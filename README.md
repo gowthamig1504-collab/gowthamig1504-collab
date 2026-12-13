@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! I'm an MCA student and an aspiring AI/ML Engineer with a strong interest in Artificial Intelligence, Machine Learning, and Data Science.specialization<br>
+Hello! I'm an MCA student and an aspiring AI/ML Engineer with a strong interest in Artificial Intelligence, Machine Learning, and Data Science.<br>
 
 
 ## 🌐 Socials:
