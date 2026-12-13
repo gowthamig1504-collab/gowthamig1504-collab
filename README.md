@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am a students<br>mca final year student with ai ,ml and data science specialization<br>
+Hello! I'm an MCA student and an aspiring AI/ML Engineer with a strong interest in Artificial Intelligence, Machine Learning, and Data Science.specialization<br>
 
 
 ## 🌐 Socials:
